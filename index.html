@@ -381,7 +381,7 @@ form.orderForm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10
       <div>
         <span class="eyebrow">Winnipeg · Hockey Builds</span>
         <h1>Your specs.<br><em>A fairer price.</em></h1>
-        <p>Choose a familiar stick as your specification reference. Twig Hub requests an unbranded build matched to the selected reference weight and kickpoint, then confirms available options before you pay anything.</p>
+        <p>Choose a familiar stick as your specification reference. Twig Hub builds to the selected reference weight and kickpoint, with custom wraps, then confirms available options before you pay anything.</p>
         <div class="actions">
           <a class="btn" href="#sticks">Explore sticks →</a>
           <a class="btn outline" href="#studio">Float a stick in the studio</a>
@@ -409,7 +409,7 @@ form.orderForm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10
           <span class="eyebrow">Player + Goalie Models</span>
           <h2>Find your next <em>twig.</em></h2>
         </div>
-        <p>Every stick is shown in its real Twig Hub photo — carbon weave and shaft graphics, a clean plain blade just like a real stick, and only the Twig Hub name on it. Pick your size, hand, flex, curve and colour on a card and it fills into the order form below automatically — no re-typing. Tap <strong>Float it</strong> to spin and zoom it in the studio, or <strong>Order</strong> to jump straight to the filled-in form.</p>
+        <p>Every stick is shown in its real Twig Hub photo — carbon weave and shaft graphics, a clean plain blade just like a real stick, and custom wraps. Pick your size, hand, flex, curve and colour on a card and it fills into the order form below automatically — no re-typing. Tap <strong>Float it</strong> to spin and zoom it in the studio, or <strong>Order</strong> to jump straight to the filled-in form.</p>
       </div>
       <div class="filters" role="group" aria-label="Filter sticks">
         <button class="filter active" data-filter="all" type="button">All sticks (17)</button>
@@ -505,7 +505,7 @@ form.orderForm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10
       <div class="story">
         <span class="eyebrow">A Simple Process</span>
         <h2>Choose a reference.<br><em>We’ll confirm the build.</em></h2>
-        <p>Reference names and feature summaries help explain the feel and specs you’re looking for. Twig Hub sticks are unbranded supplier builds; materials and construction may differ from the reference model.</p>
+        <p>Reference names and feature summaries help explain the feel and specs you’re looking for. Twig Hub sticks are built to your specs with custom wraps; materials and construction may differ from the reference model.</p>
         <p><strong>No payment is taken when you submit a request.</strong> Payment is only due after your stick is confirmed for an upcoming bulk order and you’ve received an itemized invoice.</p>
         <a class="btn" href="#order">Build your stick →</a>
       </div>
@@ -664,7 +664,7 @@ form.orderForm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10
       <h2>Quick answers.</h2>
       <details open>
         <summary>Are these official Bauer or CCM sticks?</summary>
-        <p>No. They are unbranded Twig Hub supplier builds. Brand names identify the specification reference only; materials and construction may differ.</p>
+        <p>No. Twig Hub sticks are built to your specs with custom wraps. Reference names identify the specification reference only; materials and construction may differ.</p>
       </details>
       <details>
         <summary>How much do sticks cost?</summary>
@@ -869,7 +869,7 @@ function colorSpec(name, defHex){
 
 /* ---------- Stick photos: each model is shown with the real Twig Hub stick
    photo for that model, as a transparent cutout so it can float, spin and zoom.
-   Unbranded \u2014 the only name on the stick is TwigHub.
+   Custom wraps \u2014 choose your look.
    No Bauer or CCM logos or wordmarks appear on the stick photos.
    Picking a different colourway tints the photo live via colorFilter(). ---------- */
 /* ---------- Embedded stick photos ----------
@@ -1914,7 +1914,7 @@ draw();
     order: "Ordering is done with the order form on this page:\n1. Pick your model, size, hand, flex, curve and colour on a stick card or in the Stick Studio — your picks fill the order form in automatically.\n2. Add your name and email, and choose Winnipeg pickup or shipping.\n3. Tap “Send order request” — no payment is taken.\nYou'll get an order reference code on screen and a confirmation email, and Twig Hub takes it from there.",
     confirmation: "When you send an order request, you get an order reference code on screen (it looks like TH-XXXXXX), and Twig Hub also sends a confirmation email to the email address you gave, with your stick and the same reference code in it. Quote that code if you ask about your order and Twig Hub can find it right away.",
     options: "Every stick lets you pick:\n• Size — Intermediate or Senior for player sticks; 23″ to 27″ paddle for goalie sticks\n• Hand — Left, Right, or Full Right (goalie)\n• Flex — 55 to 102 on Bauer references, 55 to 105 on CCM references (goalie sticks have no flex choice)\n• Curve — depends on the model, for example P92, P28, P88 or P90TM on player sticks, and P31 on goalie sticks\n• Colour — each model has its own colourways\n\nType a model name and I'll list its exact curves and colours.",
-    unbranded: "Twig Hub sticks are unbranded supplier builds matched to a Bauer or CCM specification reference — the brand name tells you the specs and feel the build is matched to, but the stick itself carries only the Twig Hub name, with a plain blade like a real stick. Materials and construction may differ from the retail reference model.",
+    unbranded: "Twig Hub sticks are built to your specs with custom wraps, matched to the specification reference you choose — the reference tells you the specs and feel the build is matched to. Materials and construction may differ from the retail reference model.",
     hours: "This chat is open 24/7 and answers right away, any time of day. If it can't answer something, it can take your name, email and question and send them to Twig Hub, who'll reply by email."
   };
 
@@ -2339,7 +2339,7 @@ draw();
   var FAQS = [];
   (function(){
     var FALLBACK = [
-      { q: "Are these official Bauer or CCM sticks?", a: "No. They are unbranded Twig Hub supplier builds. Brand names identify the specification reference only; materials and construction may differ." },
+      { q: "Are these official Bauer or CCM sticks?", a: "No. Twig Hub sticks are built to your specs with custom wraps. Reference names identify the specification reference only; materials and construction may differ." },
       { q: "How much do sticks cost?", a: "Player sticks are $264 CAD, the Bauer ADV One pre-order is $267 CAD, and goalie sticks are $317 CAD. These prices include the stick, inbound shipping and duty. Customer delivery shipping is extra and confirmed before payment." },
       { q: "Do I pay when I submit the order form?", a: "No \u2014 no payment is taken when you submit a request. When your stick is confirmed for an upcoming bulk order, we\u2019ll send you an itemized invoice and estimated timeline. Payment is due before we place the supplier order." },
       { q: "When will my stick arrive?", a: "Stick orders roughly take 2.5 weeks for build and shipping once the bulk order is placed. Requests are grouped \u2014 we have to have enough sticks to place an order, so that could delay it even further. We\u2019ll share an estimated timeline with your invoice, and confirm your specs and pickup or shipping details in writing." },
